@@ -17,6 +17,7 @@ El sitio presenta distintas secciones de noticias como deporte, tecnología, pol
 * HTML5
 * CSS3 (Flexbox y Grid)
 * JavaScript
+* Bootstrap
 
 ## 📂 Estructura del proyecto
 
@@ -27,6 +28,7 @@ El sitio presenta distintas secciones de noticias como deporte, tecnología, pol
 ├── style.css
 ├── app.js
 └── img/
+└──pages/ 
 ```
 
 ## 📱 Responsive Design
